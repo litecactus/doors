@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Settings app: base.menu_administration (Odoo 19). Not a home-screen app. -->
+    <menuitem id="door_menu"
+              name="Doors"
+              parent="base.menu_administration"
+              action="door_door_action"
+              sequence="45"/>
+</odoo>
