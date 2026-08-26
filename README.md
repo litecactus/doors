@@ -6,7 +6,8 @@ new tab (Basecamp-style doors).
 Manage the list under Settings → Doors. This module is not its own app
 icon; the tiles it creates sit on the home screen.
 
-Public first release is `19.0.1.0.0` (this repo has no 1.0 history).
+Current version is `19.0.1.1.0` (store listing assets; first public
+release was `19.0.1.0.0`).
 
 ## Install
 
